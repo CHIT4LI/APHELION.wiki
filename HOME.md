@@ -4,8 +4,11 @@
 </h2>
 
 
+— ☆ An all-indie group self-made group consisting of 6 multi-talented immortal members.
 
-— ☆ An all-indie group self-madee group consisting of 6 multi-talented immortal members.
+<h2 align="center">
+TALENTS
+</h2>
 
 Use the hyperlinks below or the sidebar to navigate to the Wiki pages of respective talents.
 
