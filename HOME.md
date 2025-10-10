@@ -30,3 +30,8 @@ Use the hyperlinks below or the sidebar to navigate to the Wiki pages of respect
 ###### This Github is made by [005 : CHITALI AADHARA](https://github.com/CHIT4LI/APHELION/wiki/005:-Chitali-Aadhara). 
 
 ###### Want to help editing this wiki? Create a ticket in their [Discord server](https://discord.gg/jhpGKPJ5eM) to request changes or start pull requests in the respective page!
+
+<head>
+        <!-- this the header! --!>
+<meta property="og:image" content="https://files.catbox.moe/4tmy45.jpeg”>
+</head>
