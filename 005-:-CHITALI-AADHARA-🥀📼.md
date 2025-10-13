@@ -11,6 +11,8 @@
 
 — ☆ A demon told from a different timeline from now.
 
+## TRIVIA
+
 ## LINKS
 
 RENTRY:
