@@ -6,8 +6,6 @@
 
 — ☆ An all-indie self-made group consisting of 6 multi-talented immortal members.
 
-This Wiki is a masterlist of all Aphelion members and their info.
-
 <h2 align="center">
 TALENTS
 </h2>
