@@ -17,6 +17,10 @@
 
 ## TIMELINE
 
+**August 5 2023**
+
+- “The start of a new star.” Chitali makes their first appearance on Twitter as a VTuber, quickly spreading across all platforms.
+
 ## TRIVIA
 
 - Signature Hex Code: #6e0101
@@ -38,19 +42,21 @@ COSPLAY: #Aadharasrunway
 
 THUMBNAIL: T.B.D
 
-ART: #AADHARART# 
+ART: #AADHARART
 
 ## LINKS
 
-OFFICIAL LINK:
+OFFICIAL LINK: https://rentry.co/ChitaliAadhara
 
-TWITCH:
+TWITTER: https://x.com/chitaliaadhara?s=21
 
-DISCORD:
+TWITCH: https://twitch.tv/chit4li
 
-TELEGRAM: 
+DISCORD: https://discord.gg/jhpGKPJ5eM
 
-INSTAGRAM:
+TELEGRAM: https://t.me/melencholy
+
+INSTAGRAM: https://www.instagram.com/chitaliaadhara?igsh=MTllNnh3cWJkcXN0bQ%3D%3D&utm_source=qr
 
 
 ## GALLERY
