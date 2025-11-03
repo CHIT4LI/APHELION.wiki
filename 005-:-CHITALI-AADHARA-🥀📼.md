@@ -13,8 +13,6 @@
 
 — ☆ A demon told from a different timeline from now.
 
-## GENERAL
-
 ## TIMELINE
 
 **August 5 2023**
