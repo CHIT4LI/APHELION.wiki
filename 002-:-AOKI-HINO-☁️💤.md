@@ -1,4 +1,8 @@
-![Azaria’s banner](https://files.catbox.moe/lfhzaa.jpeg)
+![]()
+
+<!--
+chitali, please ask aoki for a banner!
+-->
 
 <h4 align="center">
 “What I can do right now… Is to keep singing songs, so that I can be known.”
