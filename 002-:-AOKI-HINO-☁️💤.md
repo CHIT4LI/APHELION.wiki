@@ -34,6 +34,10 @@ HEIGHT: 5’1 / 154 cm
 
 - “The start of a new star.” Aoki makes their first appearance on Twitter as a VTuber, quickly spreading across all platforms.
 
+**November 2025**
+
+— Aoki has announced their hiatus on the 14th. It is unknown if he will graduate, and this section of the wiki will stop updating until we get new updates. Changes may continue if it was a planned change prior to her hiatus.
+
 ## TRIVIA
 
 - Signature Hex Code: #3C4C78
