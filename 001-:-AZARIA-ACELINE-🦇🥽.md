@@ -34,7 +34,7 @@ HEIGHT: 5’11 / 180 cm
 
 - Signature Hex Code: #32598F
 
-— Her fans are called Faerie (pl. Faeries)
+- Her fans are called Faerie (pl. Faeries)
 
 ## TAGS
 
