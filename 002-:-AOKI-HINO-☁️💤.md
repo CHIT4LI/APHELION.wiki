@@ -5,7 +5,7 @@ chitali, please ask aoki for a banner!
 -->
 
 <h4 align="center">
-“What I can do right now… Is to keep singing songs, so that I can be known.”
+“ What I can do right now… Is to keep singing songs, so that I can be known. ”
 </h5>
 
 ## GENERAL
