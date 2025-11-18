@@ -23,6 +23,10 @@ POSITIONS: Leader, Promoter, President
 
 HEIGHT: 5’1 / 154 cm
 
+AGE: ?
+
+BIRTHDAY: October 9th
+
 ***
 
 **APHELION’S description:**
