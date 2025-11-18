@@ -1,7 +1,7 @@
 ![APHELION's header](https://files.catbox.moe/4tmy45.jpeg)
-<h2 align="center">
+<h4 align="center">
  " The point in the object’s orbit around the sun where it is farthest from the sun. "
-</h1>
+</h5>
 
 
 — ☆ An all-indie self-made group consisting of 6 multi-talented immortal members.
