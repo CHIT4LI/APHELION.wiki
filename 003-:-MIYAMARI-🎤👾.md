@@ -7,6 +7,7 @@
 ## GENERAL
 
 NAME: 
+
 EN: Miyamari
 
 JP: みやまり
