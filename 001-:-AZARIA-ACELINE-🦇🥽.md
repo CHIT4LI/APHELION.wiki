@@ -18,11 +18,13 @@ POSITIONS: Oldest, Secretary, 2nd Promoter
 
 HEIGHT: 5’11 / 180 cm
 
+AGE: 27 years old (700 fae years old)
+
 ***
 
 **APHELION’S description:**
 
-— ☆ Azaria is the bat scientist, probably the most oldest of the group, due to the fact that she is 700 years old. Yet in fae (fairy) years, she is estimated to be 7 years old. Now, it is unkown where Azaria got her bat species due to her mother being a raven.
+— ☆ Azaria is the bat scientist, probably the most oldest of the group, due to the fact that she is 700 years old. Yet in fae (fairy) years, she is estimated to be 27 years old. Now, it is unkown where Azaria got her bat species due to her mother being a raven.
 
 ## TIMELINE
 
