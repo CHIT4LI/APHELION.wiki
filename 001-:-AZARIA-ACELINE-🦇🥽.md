@@ -48,7 +48,7 @@ MEME: #AzIfBruh
 
 COSPLAY: #Zariplay
 
-THUMBNAIL: #ZariElliptics
+THUMBNAIL: #AzAPreview
 
 ART: #Zariartistry
 
