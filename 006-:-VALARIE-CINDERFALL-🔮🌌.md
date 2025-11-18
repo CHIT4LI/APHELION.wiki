@@ -5,7 +5,7 @@ chitali, please ask valarie for a banner!
 -->
 
 <h4 align="center">
-“Sorcery is my passion.”
+“ Sorcery is my passion. ”
 </h5>
 
 ## GENERAL
