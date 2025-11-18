@@ -1,4 +1,4 @@
-![Miyamari’s banner](https://files.catbox.moe/1p0gkm.png)# 
+![Miyamari’s banner](https://files.catbox.moe/1p0gkm.png)
 
 <h4 align="center">
 “ I need a  better recording studio…! ”
