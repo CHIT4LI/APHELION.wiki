@@ -20,6 +20,8 @@ HEIGHT: 5’11 / 180 cm
 
 AGE: 27 years old (700 fae years old)
 
+BIRTHDAY: December 31
+
 ***
 
 **APHELION’S description:**
