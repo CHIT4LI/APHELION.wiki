@@ -7,6 +7,7 @@
 ## GENERAL
 
 NAME: 
+
 EN: Anaka Hinako / Hanaka Himori
 
 JP: 安中日菜子
