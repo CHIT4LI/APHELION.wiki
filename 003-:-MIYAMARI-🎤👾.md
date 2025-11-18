@@ -1,7 +1,7 @@
 ![Miyamari’s banner](https://files.catbox.moe/1p0gkm.png)# 
 
 <h4 align="center">
-“I need a  better recording studio…!”
+“ I need a  better recording studio…! ”
 </h5>
 
 ## GENERAL
