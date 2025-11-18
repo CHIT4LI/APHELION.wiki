@@ -1,7 +1,7 @@
 ![Azaria’s banner](https://files.catbox.moe/lfhzaa.jpeg)
 
 <h4 align="center">
-“May I have some of your skin?! No sexual intent.. hehe..”
+“ May I have some of your skin?! No sexual intent.. hehe.. ”
 </h5>
 
 ## GENERAL
