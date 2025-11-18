@@ -1,4 +1,4 @@
-![Valarie’s banner]()#
+![Valarie’s banner]()
 
 <!--
 chitali, please ask valarie for a banner!
