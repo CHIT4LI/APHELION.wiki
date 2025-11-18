@@ -42,7 +42,7 @@ HEIGHT: 5’1 / 154 cm
 
 - Signature Hex Code: #3C4C78
 
-— Her fans are called Hinobon (pl. Hinobons)
+- Her fans are called Hinobon (pl. Hinobons)
 
 ## TAGS
 
