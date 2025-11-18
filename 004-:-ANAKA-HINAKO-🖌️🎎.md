@@ -34,7 +34,7 @@ HEIGHT: 5’5 / 166 cm
 
 - Signature Hex Code: #92779E
 
-— Her fans are called The Nakopet (pl. Nakopets)
+- Her fans are called The Nakopet (pl. Nakopets)
 
 ## TAGS
 
