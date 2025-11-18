@@ -34,7 +34,7 @@ HEIGHT: 5’1 / 154 cm
 
 - Signature Hex Code: #998AA7
 
-— Her fans are called Staffsan (pl. Staffsans)
+- Her fans are called Staffsan (pl. Staffsans)
 
 ## TAGS
 
