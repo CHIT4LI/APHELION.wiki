@@ -1,7 +1,7 @@
 ![Anaka’s banner](https://files.catbox.moe/9achc3.jpeg)#
 
 <h4 align="center">
-“I’m gonna make you guys look dazzling!”
+“ I’m gonna make you guys look dazzling! ”
 </h5>
 
 ## GENERAL
