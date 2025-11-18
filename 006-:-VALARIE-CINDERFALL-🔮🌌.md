@@ -38,7 +38,7 @@ HEIGHT: 5’3 / 160 cm
 
 - Signature Hex Code: #C4DBBFF
 
-— Her fans are called Fortune Teller (pl. Fortune Tellers)
+- Her fans are called Fortune Teller (pl. Fortune Tellers)
 
 ## TAGS
 
