@@ -1,7 +1,7 @@
 ![Chitali’s Banner](https://files.catbox.moe/y4euem.png)
 
 <h4 align="center">
-“I’m simply here for the fun.”
+“ I’m simply here for the fun. ”
 </h5>
 
 ## GENERAL
