@@ -5,6 +5,24 @@
 </h5>
 
 ## GENERAL
+
+NAME: 
+
+EN: CHITALI AADHARA
+
+JP: チタリ・アハラ
+
+
+PRONOUNS: THEY/THEM
+
+POSITIONS: Tech support
+
+HEIGHT: 6’1 / 188 cm
+
+AGE: 359 years old 
+
+BIRTHDAY: December 27
+
 **APHELION’S description:**
 
 — ☆ The carefree demon who had quite a past, with a desire to preform for everyone as they wished without anyone holding them back now.
