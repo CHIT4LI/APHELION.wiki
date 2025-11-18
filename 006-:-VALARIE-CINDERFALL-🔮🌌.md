@@ -11,6 +11,7 @@ chitali, please ask valarie for a banner!
 ## GENERAL
 
 NAME: 
+
 EN: Valarie Cinderfall
 
 JP: ヴァレリー・シンダーフォール
