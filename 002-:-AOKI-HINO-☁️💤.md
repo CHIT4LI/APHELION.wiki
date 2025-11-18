@@ -11,6 +11,7 @@ chitali, please ask aoki for a banner!
 ## GENERAL
 
 NAME: 
+
 EN: Aoki Hino
 
 JP: 青木日野
