@@ -23,6 +23,10 @@ POSITIONS: Artist
 
 HEIGHT: 5’3 / 160 cm
 
+AGE: 19
+
+BIRTHDAY: ?
+
 ***
 
 **APHELION’S description:**
