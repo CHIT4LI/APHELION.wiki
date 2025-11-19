@@ -20,7 +20,7 @@ HEIGHT: 5’5 / 166 cm
 
 AGE: ?
 
-BIRTHDAY: ?
+BIRTHDAY: August 27
 
 ***
 
