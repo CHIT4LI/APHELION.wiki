@@ -23,6 +23,8 @@ AGE: 359 years old
 
 BIRTHDAY: December 27
 
+***
+
 **APHELION’S description:**
 
 — ☆ The carefree demon who had quite a past, with a desire to preform for everyone as they wished without anyone holding them back now.
