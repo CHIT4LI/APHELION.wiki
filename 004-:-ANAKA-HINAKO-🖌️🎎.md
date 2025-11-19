@@ -12,6 +12,10 @@ EN: Anaka Hinako / Hanaka Himori
 
 JP: 安中日菜子
 
+AGE: ?
+
+BIRTHDAY: ?
+
 
 PRONOUNS: SHE/HER
 
