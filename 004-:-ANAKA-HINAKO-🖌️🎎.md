@@ -12,16 +12,15 @@ EN: Anaka Hinako / Hanaka Himori
 
 JP: 安中日菜子
 
-AGE: ?
-
-BIRTHDAY: ?
-
-
 PRONOUNS: SHE/HER
 
 POSITIONS: Backstage Designer
 
 HEIGHT: 5’5 / 166 cm
+
+AGE: ?
+
+BIRTHDAY: ?
 
 ***
 
