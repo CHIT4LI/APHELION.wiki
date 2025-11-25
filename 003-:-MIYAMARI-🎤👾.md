@@ -37,6 +37,14 @@ HEIGHT: 5’1 / 154 cm
 
 - Her fans are called Staffsan (pl. Staffsans)
 
+- She loves tomatoes
+
+- Despises carrots
+
+- Loves boys love
+
+- Her favorite song is Chou Night of Knight by beatMARIO
+
 ## TAGS
 
 GENERAL: #Miyamari
