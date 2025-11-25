@@ -49,6 +49,8 @@ BIRTHDAY: October 9th
 
 - Her fans are called Hinobon (pl. Hinobons)
 
+- He hates tomatoes
+
 ## TAGS
 
 GENERAL: #AokiHino
