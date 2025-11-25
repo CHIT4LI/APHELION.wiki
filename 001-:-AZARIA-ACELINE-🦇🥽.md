@@ -41,6 +41,12 @@ BIRTHDAY: December 31
 
 - Her fans are called Faerie (pl. Faeries)
 
+- She does not like vegetables but she is forced to eat it.
+
+- Loves fictional men… quite a lot.
+
+- She loves Fusion (song)
+
 ## TAGS
 
 GENERAL: #AzariaAceline
