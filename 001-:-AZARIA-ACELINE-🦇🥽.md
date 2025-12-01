@@ -45,7 +45,7 @@ BIRTHDAY: December 31
 
 - Loves fictional men… quite a lot.
 
-- She loves Fusion (song)
+- She loves Fusion by Di:Verse
 
 ## TAGS
 
