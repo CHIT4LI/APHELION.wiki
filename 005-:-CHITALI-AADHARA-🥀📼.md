@@ -19,7 +19,7 @@ POSITIONS: Tech support
 
 HEIGHT: 6’1 / 188 cm
 
-AGE: 359 years old 
+AGE: 358 years old 
 
 BIRTHDAY: December 27
 
